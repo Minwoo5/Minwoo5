@@ -5,9 +5,11 @@
 
 ---
 
-Hi! I’m an Industrial and Management Engineering student at Hankuk University of Foreign Studies, interested in building AI systems for mobility and real-world environments.
+Hi! I’m an Industrial and Management Engineering student at Hankuk University of Foreign Studies.
 
-I’m particularly interested in computer vision and spatial intelligence for understanding people, places, and movement, as well as data-driven prediction and optimization for mobility and industrial systems.
+I’m interested in data science and machine learning, particularly in time-series analysis, anomaly detection, recommendation systems, information retrieval, and multimodal learning.
+
+I’m especially interested in combining different types of data and models to solve real-world prediction and personalization problems.
 
 ---
 
@@ -20,19 +22,20 @@ I’m particularly interested in computer vision and spatial intelligence for un
 
 #### Highlights
 
-- ⭐ Developed **MOON**, a context-aware pedestrian guidance system with route explanation, deviation detection, and rerouting.
-- ⭐ Built an **EV charging demand forecasting** project using Seoul neighborhood-level data and machine learning models.
-- ⭐ Designed a university cafeteria integration system for menu, nutrition, allergen, order, and meal-plan management.
-- ⭐ Led capstone project coordination, including documentation, team workflow, final deliverables, and presentation preparation.
+- ⭐ Developed **MOON**, a context-aware pedestrian guidance system using spatial and POI data with route explanation and automatic rerouting.
+- ⭐ Analyzed large-scale LTE base station time-series data for **anomaly detection**.
+- ⭐ Built a **Btv content recommendation** project using viewing-history data and collaborative filtering.
+- ⭐ Developed a **semiconductor package test prediction** model using process indicator data and machine learning.
+- ⭐ Led capstone project coordination, including project planning, task allocation, and final presentation.
 
 <br>
 
 #### Proficiencies
 
-- 📚 **Languages:** Python, Java, SQL
-- 🧠 **Data & AI:** Pandas, Scikit-learn, Machine Learning, Data Visualization
-- 🔧 **Development & Tools:** Git, GitHub, VS Code, Notion, REST API
-- 🚗 **Interests:** Computer Vision, Spatial Intelligence, Mobility AI, Industrial AI
+- 📚 **Languages:** Python, SQL, JavaScript
+- 🧠 **Data & AI:** pandas, NumPy, scikit-learn, Matplotlib, Seaborn
+- 🔧 **Development & Tools:** Git, GitHub, MLflow
+- 🔍 **Interests:** Time-Series Analysis, Anomaly Detection, Recommendation Systems, Information Retrieval, Multimodal Learning
 
 </details>
 
@@ -41,9 +44,7 @@ I’m particularly interested in computer vision and spatial intelligence for un
 ### Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
