@@ -1,7 +1,7 @@
 ## 👋 Nice ways to reach me
 
 [![Naver Mail](https://img.shields.io/badge/Naver%20Mail-danny3274%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:danny3274@naver.com)
-[![GitHub](https://img.shields.io/badge/GitHub-@danny3274-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/danny3274)
+[![GitHub](https://img.shields.io/badge/GitHub-@danny3274-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Minwoo5)
 
 ---
 
