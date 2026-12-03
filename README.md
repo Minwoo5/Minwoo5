@@ -1,54 +1,64 @@
 
-## 👋 Nice ways to reach me
+## 👋 About Me
 
-[![Gmail](https://img.shields.io/badge/Gmail-danny6908%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:danny6908@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-@danny3274-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Minwoo5)
+Hi! I'm Minwoo Oh, an Industrial and Management Engineering student at Hankuk University of Foreign Studies.
 
----
+I'll be joining the M.S. program in Industrial Engineering at **Hanyang University (2027–)**.
 
-Hi! I'm an Industrial and Management Engineering student at Hankuk University of Foreign Studies and an incoming M.S. student in Industrial Engineering at Hanyang University (2027–).
+My research interests focus on **AI-based anomaly detection in additive manufacturing**, particularly using multivariate time-series and multimodal data.
 
-I'm interested in **Manufacturing AI and Machine Learning**, particularly in **multivariate time-series analysis, multimodal learning, and anomaly detection**.
-
-I'm especially interested in developing **anomaly detection methods for additive manufacturing processes** using multivariate sensor data and multimodal information.
-
-My research interests include **learning relationships among sensors under varying operating conditions**, identifying anomalous patterns, and addressing the challenges of limited anomaly data.
+I'm also interested in **generative models for imbalanced manufacturing data**, with a focus on augmenting limited defect samples and improving anomaly detection performance.
 
 ---
 
-### Personal Stats
+### 🔍 Research Interests
 
-<details open>
-<summary>Highlights / Proficiencies</summary>
-
-<br>
-
-#### Highlights
-
-- ⭐ Analyzed large-scale LTE base station time-series data for **anomaly detection**.
-- ⭐ Developed a **semiconductor package test prediction** model using process indicator data and machine learning.
-- ⭐ Developed **MOON**, a context-aware pedestrian guidance system using spatial and POI data with route explanation and automatic rerouting.
-- ⭐ Built a **Btv content recommendation** project using viewing-history data and collaborative filtering.
-- ⭐ Led capstone project coordination, including project planning, task allocation, and final presentation.
-
-<br>
-
-#### Proficiencies
-
-- **Languages:** Python, SQL, JavaScript
-- **Data & AI:** pandas, NumPy, scikit-learn, Matplotlib, Seaborn
-- **Development & Tools:** Git, GitHub, MLflow
-- **Research Interests:** Manufacturing AI, Additive Manufacturing, Multivariate Time-Series Analysis, Multimodal Learning, Anomaly Detection, Sensor Relationship Learning
-
-</details>
+- **Additive Manufacturing & Manufacturing AI**
+- **Multivariate Time-Series Anomaly Detection**
+- **Multimodal Learning & Sensor Data Fusion**
+- **Generative Models & Data Augmentation**
+- **Imbalanced Learning**
 
 ---
 
-### Skills
+### ⭐ Projects
+
+- **LTE Base Station Anomaly Detection**
+  - Analyzed large-scale multivariate time-series data and applied various anomaly detection methods.
+
+- **Semiconductor Package Test Prediction**
+  - Explored classification, anomaly detection, and sampling methods for imbalanced process data.
+
+- **MOON — Context-Aware Pedestrian Navigation**
+  - Developed a navigation system using spatial data, POI information, and LLM-based explanations.
+
+- **Btv Content Recommendation**
+  - Built recommendation models using viewing-history data and collaborative filtering.
+
+- **Logistics Network Optimization**
+  - Compared facility location and vehicle routing approaches under different operating constraints.
+
+---
+
+### 🛠️ Skills
+
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+**Data & Machine Learning**
+
+`pandas` · `NumPy` · `scikit-learn` · `PyTorch` · `Matplotlib` · `Seaborn`
+
+**Tools**
+
+`Git` · `GitHub` · `MLflow`
+
+---
+
+### 📫 Contact
+
+[![Gmail](https://img.shields.io/badge/Gmail-danny6908%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:danny6908@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Minwoo5)
